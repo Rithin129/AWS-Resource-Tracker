@@ -1,0 +1,165 @@
+-bash: */5: No such file or directory
++ echo 'print list of s3 buckets'
+print list of s3 buckets
++ aws s3 ls
++ echo 'print list of ec2 instances'
+print list of ec2 instances
++ aws ec2 describe-instances
++ jq '.Reservations[].Instances[].InstanceId'
+"i-0e414e10f63e18cb7"
+"i-02db6b58533c14bea"
+"i-0376708a53d572d31"
++ echo 'print list of lambda functions'
+print list of lambda functions
++ aws lambda list-functions
++ echo 'print list of IAM Users'
+print list of IAM Users
++ aws iam list-users
+{
+    "Users": [
+        {
+            "Path": "/",
+            "UserName": "RithinBajjuri129",
+            "UserId": "AIDAR4TQTWJMXWUSSP3ZL",
+            "Arn": "arn:aws:iam::130158932569:user/RithinBajjuri129",
+            "CreateDate": "2025-09-08T05:16:48+00:00"
+        }
+    ]
+}
++ echo 'print list of s3 buckets'
+print list of s3 buckets
++ aws s3 ls
++ echo 'print list of ec2 instances'
+print list of ec2 instances
++ aws ec2 describe-instances
++ jq '.Reservations[].Instances[].InstanceId'
+"i-0e414e10f63e18cb7"
+"i-02db6b58533c14bea"
+"i-0376708a53d572d31"
++ echo 'print list of lambda functions'
+print list of lambda functions
++ aws lambda list-functions
++ echo 'print list of IAM Users'
+print list of IAM Users
++ aws iam list-users
+{
+    "Users": [
+        {
+            "Path": "/",
+            "UserName": "RithinBajjuri129",
+            "UserId": "AIDAR4TQTWJMXWUSSP3ZL",
+            "Arn": "arn:aws:iam::130158932569:user/RithinBajjuri129",
+            "CreateDate": "2025-09-08T05:16:48+00:00"
+        }
+    ]
+}
++ echo 'print list of s3 buckets'
+print list of s3 buckets
++ aws s3 ls
++ echo 'print list of ec2 instances'
+print list of ec2 instances
++ aws ec2 describe-instances
++ jq '.Reservations[].Instances[].InstanceId'
+"i-0e414e10f63e18cb7"
+"i-02db6b58533c14bea"
+"i-0376708a53d572d31"
++ echo 'print list of lambda functions'
+print list of lambda functions
++ aws lambda list-functions
++ echo 'print list of IAM Users'
+print list of IAM Users
++ aws iam list-users
+{
+    "Users": [
+        {
+            "Path": "/",
+            "UserName": "RithinBajjuri129",
+            "UserId": "AIDAR4TQTWJMXWUSSP3ZL",
+            "Arn": "arn:aws:iam::130158932569:user/RithinBajjuri129",
+            "CreateDate": "2025-09-08T05:16:48+00:00"
+        }
+    ]
+}
++ echo 'print list of s3 buckets'
+print list of s3 buckets
++ aws s3 ls
++ echo 'print list of ec2 instances'
+print list of ec2 instances
++ aws ec2 describe-instances
++ jq '.Reservations[].Instances[].InstanceId'
+"i-0e414e10f63e18cb7"
+"i-02db6b58533c14bea"
+"i-0376708a53d572d31"
++ echo 'print list of lambda functions'
+print list of lambda functions
++ aws lambda list-functions
++ echo 'print list of IAM Users'
+print list of IAM Users
++ aws iam list-users
+{
+    "Users": [
+        {
+            "Path": "/",
+            "UserName": "RithinBajjuri129",
+            "UserId": "AIDAR4TQTWJMXWUSSP3ZL",
+            "Arn": "arn:aws:iam::130158932569:user/RithinBajjuri129",
+            "CreateDate": "2025-09-08T05:16:48+00:00"
+        }
+    ]
+}
+===== AWS Resource Report: Mon Dec 29 04:55:01 UTC 2025 =====
++ echo 'print list of s3 buckets'
+print list of s3 buckets
++ aws s3 ls
++ echo 'print list of ec2 instances'
+print list of ec2 instances
++ aws ec2 describe-instances
++ jq '.Reservations[].Instances[].InstanceId'
+"i-0e414e10f63e18cb7"
+"i-02db6b58533c14bea"
+"i-0376708a53d572d31"
++ echo 'print list of lambda functions'
+print list of lambda functions
++ aws lambda list-functions
++ echo 'print list of IAM Users'
+print list of IAM Users
++ aws iam list-users
+{
+    "Users": [
+        {
+            "Path": "/",
+            "UserName": "RithinBajjuri129",
+            "UserId": "AIDAR4TQTWJMXWUSSP3ZL",
+            "Arn": "arn:aws:iam::130158932569:user/RithinBajjuri129",
+            "CreateDate": "2025-09-08T05:16:48+00:00"
+        }
+    ]
+}
+===== AWS Resource Report: Mon Dec 29 05:00:01 UTC 2025 =====
++ echo 'print list of s3 buckets'
+print list of s3 buckets
++ aws s3 ls
++ echo 'print list of ec2 instances'
+print list of ec2 instances
++ aws ec2 describe-instances
++ jq '.Reservations[].Instances[].InstanceId'
+"i-0e414e10f63e18cb7"
+"i-02db6b58533c14bea"
+"i-0376708a53d572d31"
++ echo 'print list of lambda functions'
+print list of lambda functions
++ aws lambda list-functions
++ echo 'print list of IAM Users'
+print list of IAM Users
++ aws iam list-users
+{
+    "Users": [
+        {
+            "Path": "/",
+            "UserName": "RithinBajjuri129",
+            "UserId": "AIDAR4TQTWJMXWUSSP3ZL",
+            "Arn": "arn:aws:iam::130158932569:user/RithinBajjuri129",
+            "CreateDate": "2025-09-08T05:16:48+00:00"
+        }
+    ]
+}
