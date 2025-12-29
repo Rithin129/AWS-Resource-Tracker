@@ -1,0 +1,4 @@
+aws_report.log
+*.log
+*.tmp
+*.bak
